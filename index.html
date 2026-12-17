@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Can Undetected Coolant Leaks Lead to Severe Internal Diesel Engine Damage?</title>
+<meta name="description" content="Undetected coolant leaks can cause severe internal diesel engine damage. Learn the warning signs, risks, and how professional Diesel Engine Repair in Sacramento CA helps.">
+<link rel="icon" href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb66aCO8f6uIHgLltVd2LttT_IzPc696extlpO1ZKK0Ww6Y3885HUKeVuQdcLPbBV_jUDmE2iYUCkNkk7YZ3sCcsF1COO_clJEmPQo320Kr3aKqpQ-XiCh8Tvmm-c5-u381p0tsB9roHqm_r=w203-h176-k-no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#000000;
+    --surface:#0a0a0a;
+    --card:#111111;
+    --card-2:#161616;
+    --accent:#FFC65E;
+    --accent-2:#e6ab35;
+    --text:#f4f4f4;
+    --muted:#b5b5b5;
+    --line:rgba(255,198,94,.16);
+    --line-strong:rgba(255,198,94,.38);
+    --radius:20px;
+    --shadow:0 18px 50px rgba(0,0,0,.65);
+    --glow:0 0 40px rgba(255,198,94,.12);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.85;
+    overflow-x:hidden;
+    position:relative;
+  }
+
+  /* Ambient background glows */
+  body::before,
+  body::after{
+    content:"";
+    position:fixed;
+    border-radius:50%;
+    filter:blur(140px);
+    opacity:.35;
+    pointer-events:none;
+    z-index:0;
+  }
+  body::before{
+    width:520px;height:520px;
+    background:rgba(255,198,94,.16);
+    top:-220px;left:-180px;
+    animation:floatGlow 16s ease-in-out infinite alternate;
+  }
+  body::after{
+    width:460px;height:460px;
+    background:rgba(255,198,94,.10);
+    bottom:-200px;right:-160px;
+    animation:floatGlow 20s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes floatGlow{
+    from{transform:translate3d(0,0,0) scale(1);}
+    to{transform:translate3d(40px,50px,0) scale(1.12);}
+  }
+
+  img{max-width:100%;display:block;}
+  a{color:var(--accent);text-decoration:none;transition:color .25s ease;}
+  a:hover{color:#fff;}
+
+  /* ===== Reading progress bar ===== */
+  #progress{
+    position:fixed;top:0;left:0;height:3px;width:0%;
+    background:linear-gradient(90deg,var(--accent-2),var(--accent),#fff6dd);
+    z-index:9999;
+    box-shadow:0 0 14px rgba(255,198,94,.7);
+    transition:width .1s linear;
+  }
+
+  /* ===== Header ===== */
+  .site-header{
+    position:fixed;top:0;left:0;right:0;
+    z-index:900;
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(255,198,94,.12);
+    transition:background .35s ease,border-color .35s ease,box-shadow .35s ease;
+  }
+  .site-header.scrolled{
+    background:rgba(0,0,0,.88);
+    border-color:var(--line);
+    box-shadow:0 10px 40px rgba(0,0,0,.6);
+  }
+  .header-inner{
+    max-width:1180px;margin:0 auto;
+    padding:12px 20px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;}
+  .brand img{
+    width:46px;height:46px;border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--accent);
+    box-shadow:0 0 18px rgba(255,198,94,.45);
+    flex-shrink:0;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.2;min-width:0;}
+  .brand-text strong{
+    font-family:'Outfit',sans-serif;font-weight:700;
+    font-size:15.5px;letter-spacing:.3px;color:#fff;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .brand-text span{
+    font-size:11.5px;color:var(--muted);letter-spacing:.9px;text-transform:uppercase;
+  }
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    background:linear-gradient(135deg,#FFC65E,#e9ae34);
+    color:#111 !important;
+    font-family:'Outfit',sans-serif;
+    font-weight:700;font-size:14.5px;letter-spacing:.3px;
+    padding:12px 22px;border-radius:50px;
+    border:none;cursor:pointer;
+    box-shadow:0 8px 26px rgba(255,198,94,.32);
+    transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 36px rgba(255,198,94,.5);
+    filter:brightness(1.06);
+    color:#111 !important;
+  }
+  .btn:active{transform:translateY(-1px);}
+  .btn-outline{
+    background:transparent;
+    border:1.6px solid var(--accent);
+    color:var(--accent) !important;
+    box-shadow:none;
+  }
+  .btn-outline:hover{
+    background:rgba(255,198,94,.1);
+    box-shadow:0 10px 30px rgba(255,198,94,.22);
+    color:var(--accent) !important;
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;z-index:1;
+    padding:150px 20px 62px;
+    text-align:center;
+    max-width:980px;margin:0 auto;
+  }
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,198,94,.08);
+    border:1px solid var(--line-strong);
+    color:var(--accent);
+    font-family:'Outfit',sans-serif;
+    font-size:12.5px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;
+    padding:8px 18px;border-radius:50px;
+    margin-bottom:26px;
+    animation:fadeUp .9s ease both;
+  }
+  .hero-badge i{
+    width:7px;height:7px;border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 12px var(--accent);
+    animation:pulseDot 2s ease-in-out infinite;
+  }
+  @keyframes pulseDot{
+    0%,100%{opacity:1;transform:scale(1);}
+    50%{opacity:.35;transform:scale(.75);}
+  }
+
+  .hero h1{
+    font-family:'Outfit',sans-serif;
+    font-weight:800;
+    font-size:clamp(1.75rem,4.4vw,3.05rem);
+    line-height:1.22;
+    letter-spacing:-.6px;
+    color:#ffffff;
+    margin-bottom:24px;
+    animation:fadeUp 1s ease .1s both;
+  }
+  .hero h1 .hl{
+    background:linear-gradient(120deg,#FFC65E 0%,#ffe6b0 50%,#FFC65E 100%);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-size:200% auto;
+    animation:shine 6s linear infinite;
+  }
+  @keyframes shine{
+    to{background-position:200% center;}
+  }
+  .hero-divider{
+    width:110px;height:3px;margin:0 auto 30px;
+    border-radius:4px;
+    background:linear-gradient(90deg,transparent,var(--accent),transparent);
+    box-shadow:0 0 18px rgba(255,198,94,.6);
+    animation:fadeUp 1s ease .2s both;
+  }
+  .hero-actions{
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
+    animation:fadeUp 1s ease .3s both;
+  }
+  @keyframes fadeUp{
+    from{opacity:0;transform:translateY(26px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+
+  /* ===== Article wrapper ===== */
+  .article-wrap{
+    position:relative;z-index:1;
+    max-width:960px;
+    margin:0 auto;
+    padding:10px 20px 40px;
+  }
+
+  .lead{
+    background:linear-gradient(180deg,rgba(255,198,94,.07),rgba(255,198,94,.015));
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    border-radius:var(--radius);
+    padding:32px 30px;
+    margin-bottom:44px;
+    box-shadow:var(--shadow);
+  }
+  .lead p{color:#e7e7e7;font-size:17.5px;}
+  .lead p + p{margin-top:18px;}
+
+  /* ===== Section cards ===== */
+  .card{
+    background:linear-gradient(180deg,#121212 0%,#0a0a0a 100%);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:34px 32px;
+    margin-bottom:26px;
+    box-shadow:var(--shadow);
+    position:relative;
+    overflow:hidden;
+    transition:transform .4s cubic-bezier(.2,.8,.2,1),
+               border-color .4s ease,
+               box-shadow .4s ease;
+  }
+  .card::before{
+    content:"";
+    position:absolute;top:0;left:0;right:0;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(255,198,94,.55),transparent);
+    opacity:0;transition:opacity .4s ease;
+  }
+  .card:hover{
+    transform:translateY(-6px);
+    border-color:var(--line-strong);
+    box-shadow:0 26px 60px rgba(0,0,0,.75),var(--glow);
+  }
+  .card:hover::before{opacity:1;}
+
+  .card h2{
+    font-family:'Outfit',sans-serif;
+    font-weight:700;
+    font-size:clamp(1.16rem,2.3vw,1.5rem);
+    line-height:1.35;
+    color:var(--accent);
+    letter-spacing:-.2px;
+    margin-bottom:20px;
+    padding-bottom:16px;
+    border-bottom:1px solid rgba(255,198,94,.13);
+    position:relative;
+  }
+  .card h2::after{
+    content:"";
+    position:absolute;bottom:-1px;left:0;
+    width:64px;height:2px;
+    background:linear-gradient(90deg,var(--accent),transparent);
+    border-radius:2px;
+  }
+  .card p{color:#dcdcdc;font-size:16.6px;}
+  .card p + p{margin-top:16px;}
+
+  /* ===== FAQ ===== */
+  .faq-block{
+    margin:56px 0 10px;
+  }
+  .section-title{
+    font-family:'Outfit',sans-serif;
+    font-weight:800;
+    font-size:clamp(1.5rem,3.2vw,2.1rem);
+    color:#fff;
+    text-align:center;
+    letter-spacing:-.4px;
+    margin-bottom:12px;
+  }
+  .section-sub{
+    text-align:center;
+    width:96px;height:3px;margin:0 auto 34px;
+    border-radius:4px;
+    background:linear-gradient(90deg,transparent,var(--accent),transparent);
+    box-shadow:0 0 16px rgba(255,198,94,.55);
+  }
+
+  details.faq{
+    background:linear-gradient(180deg,#121212 0%,#0a0a0a 100%);
+    border:1px solid var(--line);
+    border-radius:16px;
+    margin-bottom:14px;
+    overflow:hidden;
+    transition:border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+  }
+  details.faq:hover{
+    border-color:var(--line-strong);
+    box-shadow:0 14px 40px rgba(0,0,0,.6),var(--glow);
+    transform:translateY(-3px);
+  }
+  details.faq[open]{
+    border-color:var(--line-strong);
+    box-shadow:0 18px 46px rgba(0,0,0,.7),var(--glow);
+  }
+  details.faq summary{
+    list-style:none;
+    cursor:pointer;
+    padding:20px 58px 20px 24px;
+    font-family:'Outfit',sans-serif;
+    font-weight:600;
+    font-size:16.6px;
+    color:#ffffff;
+    position:relative;
+    transition:color .3s ease;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary:hover{color:var(--accent);}
+  details.faq summary::after{
+    content:"+";
+    position:absolute;right:22px;top:50%;
+    transform:translateY(-50%);
+    width:28px;height:28px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:50%;
+    background:rgba(255,198,94,.12);
+    border:1px solid var(--line-strong);
+    color:var(--accent);
+    font-size:18px;font-weight:700;line-height:1;
+    transition:transform .35s ease,background .35s ease;
+  }
+  details.faq[open] summary::after{
+    content:"–";
+    transform:translateY(-50%) rotate(180deg);
+    background:var(--accent);
+    color:#111;
+  }
+  details.faq .faq-answer{
+    padding:0 24px 22px;
+    color:#cfcfcf;
+    font-size:16.3px;
+    animation:faqIn .4s ease both;
+  }
+  @keyframes faqIn{
+    from{opacity:0;transform:translateY(-8px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+
+  /* ===== Conclusion ===== */
+  .conclusion{
+    background:
+      radial-gradient(circle at top right,rgba(255,198,94,.1),transparent 60%),
+      linear-gradient(180deg,#141414 0%,#0a0a0a 100%);
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius);
+    padding:38px 34px;
+    margin:52px 0 10px;
+    box-shadow:var(--shadow),var(--glow);
+    position:relative;
+    overflow:hidden;
+  }
+  .conclusion::after{
+    content:"";
+    position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--accent-2),var(--accent),transparent);
+  }
+  .conclusion h2{
+    font-family:'Outfit',sans-serif;
+    font-weight:800;
+    font-size:clamp(1.4rem,3vw,1.95rem);
+    color:var(--accent);
+    margin-bottom:20px;
+    letter-spacing:-.3px;
+  }
+  .conclusion p{color:#e3e3e3;font-size:16.9px;}
+  .conclusion p + p{margin-top:16px;}
+
+  /* ===== Internal Linking Card ===== */
+  .interlink-section{
+    margin:52px 0 10px;
+    position:relative;
+  }
+  .interlink-head{
+    text-align:center;
+    margin-bottom:28px;
+  }
+  .interlink-head span{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,198,94,.08);
+    border:1px solid var(--line-strong);
+    color:var(--accent);
+    font-family:'Outfit',sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;
+    padding:7px 16px;border-radius:50px;
+    margin-bottom:14px;
+  }
+  .interlink-head h2{
+    font-family:'Outfit',sans-serif;
+    font-weight:800;
+    font-size:clamp(1.35rem,2.9vw,1.85rem);
+    color:#fff;
+    letter-spacing:-.3px;
+  }
+
+  .interlink-card{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    background:
+      radial-gradient(circle at top right,rgba(255,198,94,.12),transparent 55%),
+      linear-gradient(135deg,#141414 0%,#0a0a0a 100%);
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius);
+    padding:30px 30px;
+    box-shadow:var(--shadow),var(--glow);
+    position:relative;
+    overflow:hidden;
+    transition:transform .45s cubic-bezier(.2,.8,.2,1),
+               border-color .45s ease,
+               box-shadow .45s ease;
+  }
+  .interlink-card::before{
+    content:"";
+    position:absolute;
+    top:-60%;right:-30%;
+    width:320px;height:320px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(255,198,94,.16),transparent 70%);
+    transition:transform .6s ease;
+    pointer-events:none;
+  }
+  .interlink-card:hover{
+    transform:translateY(-7px);
+    border-color:var(--accent);
+    box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 60px rgba(255,198,94,.2);
+  }
+  .interlink-card:hover::before{transform:scale(1.25);}
+
+  .interlink-icon{
+    flex-shrink:0;
+    width:78px;height:78px;
+    border-radius:20px;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,rgba(255,198,94,.22),rgba(255,198,94,.05));
+    border:1px solid var(--line-strong);
+    box-shadow:inset 0 0 22px rgba(255,198,94,.12);
+    transition:transform .45s ease,box-shadow .45s ease;
+  }
+  .interlink-card:hover .interlink-icon{
+    transform:rotate(-6deg) scale(1.06);
+    box-shadow:inset 0 0 26px rgba(255,198,94,.25),0 0 30px rgba(255,198,94,.28);
+  }
+  .interlink-icon svg{width:38px;height:38px;fill:var(--accent);}
+
+  .interlink-body{flex:1;min-width:0;}
+  .interlink-tag{
+    display:inline-block;
+    font-family:'Outfit',sans-serif;
+    font-size:11.5px;font-weight:600;
+    letter-spacing:1.4px;text-transform:uppercase;
+    color:var(--accent);
+    background:rgba(255,198,94,.1);
+    border:1px solid var(--line);
+    padding:4px 12px;border-radius:50px;
+    margin-bottom:12px;
+  }
+  .interlink-body h3{
+    font-family:'Outfit',sans-serif;
+    font-weight:700;
+    font-size:clamp(1.05rem,2.1vw,1.28rem);
+    line-height:1.45;
+    color:#ffffff;
+    margin-bottom:10px;
+    transition:color .3s ease;
+  }
+  .interlink-card:hover .interlink-body h3{color:var(--accent);}
+  .interlink-body p{
+    color:var(--muted);
+    font-size:15.3px;
+    line-height:1.75;
+    margin-bottom:18px;
+  }
+  .interlink-cta{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:'Outfit',sans-serif;
+    font-weight:700;font-size:14.5px;
+    color:#111;
+    background:linear-gradient(135deg,#FFC65E,#e9ae34);
+    padding:11px 22px;
+    border-radius:50px;
+    box-shadow:0 8px 24px rgba(255,198,94,.3);
+    transition:transform .3s ease,box-shadow .3s ease;
+  }
+  .interlink-cta:hover{
+    transform:translateX(5px);
+    box-shadow:0 12px 30px rgba(255,198,94,.48);
+    color:#111;
+  }
+  .interlink-cta svg{width:15px;height:15px;fill:#111;}
+
+  /* ===== Map Section ===== */
+  .map-section{
+    margin:60px 0 10px;
+    background:linear-gradient(180deg,#111111 0%,#080808 100%);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:34px 30px;
+    box-shadow:var(--shadow);
+  }
+  .map-section h2{
+    font-family:'Outfit',sans-serif;
+    font-weight:800;
+    font-size:clamp(1.35rem,2.9vw,1.85rem);
+    color:#fff;
+    text-align:center;
+    margin-bottom:10px;
+    letter-spacing:-.3px;
+  }
+  .map-section h2 span{color:var(--accent);}
+  .map-frame{
+    position:relative;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid var(--line-strong);
+    box-shadow:0 0 40px rgba(255,198,94,.12);
+    margin-top:24px;
+  }
+  .map-frame iframe{
+    display:block;
+    width:100% !important;
+    height:430px !important;
+    border:0;
+    filter:grayscale(1) invert(.92) contrast(.92);
+    transition:filter .5s ease;
+  }
+  .map-frame:hover iframe{filter:grayscale(.15) invert(0) contrast(1);}
+  .map-actions{
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px;
+  }
+
+  /* ===== Contact strip ===== */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:16px;
+    margin-top:26px;
+  }
+  .contact-item{
+    background:rgba(255,198,94,.05);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:18px 20px;
+    transition:border-color .35s ease,transform .35s ease,background .35s ease;
+  }
+  .contact-item:hover{
+    border-color:var(--line-strong);
+    background:rgba(255,198,94,.09);
+    transform:translateY(-4px);
+  }
+  .contact-item h3{
+    font-family:'Outfit',sans-serif;
+    font-size:12.5px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:7px;
+    font-weight:600;
+  }
+  .contact-item p,
+  .contact-item a{
+    font-size:15.4px;
+    color:#dcdcdc;
+    line-height:1.6;
+    word-break:break-word;
+  }
+  .contact-item a:hover{color:var(--accent);}
+
+  /* ===== Footer ===== */
+  .site-footer{
+    position:relative;z-index:1;
+    margin-top:70px;
+    border-top:1px solid rgba(255,198,94,.16);
+    background:linear-gradient(180deg,#050505,#000000);
+    padding:52px 20px 34px;
+  }
+  .footer-inner{
+    max-width:960px;margin:0 auto;text-align:center;
+  }
+  .footer-logo{
+    width:66px;height:66px;border-radius:50%;
+    object-fit:cover;margin:0 auto 16px;
+    border:2px solid var(--accent);
+    box-shadow:0 0 26px rgba(255,198,94,.45);
+  }
+  .footer-inner h3{
+    font-family:'Outfit',sans-serif;
+    font-size:1.25rem;font-weight:700;color:#fff;margin-bottom:10px;
+  }
+  .footer-inner p{color:var(--muted);font-size:15px;line-height:1.8;}
+  .footer-inner .footer-links{
+    display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;
+    margin:22px 0 18px;
+    font-size:15px;
+  }
+  .footer-bottom{
+    margin-top:26px;padding-top:20px;
+    border-top:1px solid rgba(255,198,94,.1);
+    font-size:13.5px;color:#7d7d7d;
+  }
+
+  /* ===== Reveal animation ===== */
+  .reveal{
+    opacity:0;
+    transform:translateY(34px);
+    transition:opacity .8s cubic-bezier(.2,.8,.2,1),
+               transform .8s cubic-bezier(.2,.8,.2,1);
+    will-change:opacity,transform;
+  }
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ===== Floating call (mobile) ===== */
+  .float-call{
+    position:fixed;
+    right:18px;bottom:18px;
+    z-index:950;
+    width:56px;height:56px;
+    border-radius:50%;
+    display:none;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#FFC65E,#e9ae34);
+    box-shadow:0 10px 30px rgba(255,198,94,.5);
+    animation:bounceIn 2.4s ease-in-out infinite;
+  }
+  .float-call svg{width:26px;height:26px;fill:#111;}
+  @keyframes bounceIn{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-7px);}
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width:860px){
+    .hero{padding:132px 18px 48px;}
+    .card{padding:28px 24px;}
+    .lead{padding:26px 22px;}
+    .conclusion{padding:30px 24px;}
+    .map-section{padding:28px 20px;}
+    .map-frame iframe{height:340px !important;}
+    .interlink-card{padding:26px 24px;gap:18px;}
+    .interlink-icon{width:64px;height:64px;border-radius:16px;}
+    .interlink-icon svg{width:30px;height:30px;}
+  }
+
+  @media (max-width:600px){
+    body{font-size:16.4px;}
+    .header-inner{padding:10px 16px;gap:10px;}
+    .brand img{width:40px;height:40px;}
+    .brand-text strong{font-size:13.5px;}
+    .brand-text span{font-size:10px;}
+    .header-inner .btn{padding:10px 16px;font-size:13px;}
+    .hero{padding:120px 16px 40px;}
+    .hero h1{font-size:1.62rem;line-height:1.3;}
+    .hero-actions{gap:10px;}
+    .hero-actions .btn{width:100%;}
+    .article-wrap{padding:6px 16px 30px;}
+    .card{padding:24px 20px;border-radius:16px;}
+    .card h2{font-size:1.12rem;}
+    .card p{font-size:16px;}
+    .lead p{font-size:16.3px;}
+    details.faq summary{font-size:15.6px;padding:18px 52px 18px 18px;}
+    details.faq .faq-answer{padding:0 18px 18px;font-size:15.6px;}
+    .conclusion{padding:26px 20px;border-radius:16px;}
+    .map-section{padding:24px 16px;border-radius:16px;}
+    .map-frame iframe{height:290px !important;}
+    .float-call{display:flex;}
+    .site-footer{padding:40px 16px 28px;}
+
+    /* Interlink card stacks on mobile */
+    .interlink-card{
+      flex-direction:column;
+      align-items:flex-start;
+      padding:24px 20px;
+      gap:16px;
+      border-radius:16px;
+    }
+    .interlink-icon{width:58px;height:58px;border-radius:14px;}
+    .interlink-icon svg{width:27px;height:27px;}
+    .interlink-body p{font-size:14.8px;}
+    .interlink-cta{width:100%;justify-content:center;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    .reveal{opacity:1;transform:none;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="http://mjtruckrepairsca.com/" aria-label="M&amp;J truck &amp; trailer Repair">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb66aCO8f6uIHgLltVd2LttT_IzPc696extlpO1ZKK0Ww6Y3885HUKeVuQdcLPbBV_jUDmE2iYUCkNkk7YZ3sCcsF1COO_clJEmPQo320Kr3aKqpQ-XiCh8Tvmm-c5-u381p0tsB9roHqm_r=w203-h176-k-no" alt="M&amp;J truck &amp; trailer Repair Logo">
+      <span class="brand-text">
+        <strong>M&amp;J truck &amp; trailer Repair</strong>
+        <span>Sacramento, CA</span>
+      </span>
+    </a>
+    <a class="btn" href="tel:+12795995541">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="#111" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+      (279) 599-5541
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <span class="hero-badge"><i></i> Diesel Engine Maintenance Guide</span>
+  <h1>How Can <span class="hl">Undetected Coolant Leaks</span> Lead to Severe Internal Diesel Engine Damage?</h1>
+  <div class="hero-divider"></div>
+  <div class="hero-actions">
+    <a class="btn" href="tel:+12795995541">Call (279) 599-5541</a>
+    <a class="btn btn-outline" href="https://maps.app.goo.gl/TwFEfTBAgVk2kup4A" target="_blank" rel="noopener">Find Us on Google Maps</a>
+  </div>
+</section>
+
+<!-- ================= ARTICLE ================= -->
+<main class="article-wrap">
+  <article>
+
+    <!-- ===== Intro / Lead ===== -->
+    <div class="lead reveal">
+      <p>Coolant plays an important role in keeping a diesel engine within its normal operating temperature. It moves through the engine and radiator to control heat and protect internal components. However, even a small coolant leak can create serious problems when drivers fail to notice it early. Over time, coolant loss can cause overheating, poor lubrication, corrosion, and expensive engine damage.</p>
+      <p>Many diesel engine problems begin with warning signs that are easy to overlook. A slow coolant leak may not leave a large puddle under the truck. Instead, coolant can escape through damaged hoses, worn seals, a faulty water pump, or internal engine passages. As the coolant level drops, the engine may struggle to manage heat during demanding driving conditions.</p>
+      <p>For commercial truck owners, these problems can lead to unexpected breakdowns and costly downtime. Understanding the risks of <a href="https://maps.app.goo.gl/TwFEfTBAgVk2kup4A" target="_blank" rel="noopener">coolant leaks</a> helps drivers take action before major damage occurs. Professional Diesel Engine Repair in Sacramento CA can help identify hidden leaks and protect important engine components.</p>
+    </div>
+
+    <!-- ===== Section 1 ===== -->
+    <section class="card reveal">
+      <h2>1. Why Coolant Is Essential for Diesel Engine Performance</h2>
+      <p>A diesel engine produces significant heat while operating. The cooling system controls this heat by circulating coolant through passages around the engine. The heated coolant then moves toward the radiator, where excess heat is released.</p>
+      <p>This process helps protect the cylinder head, engine block, pistons, and other internal components. Coolant also contains additives that help prevent rust, corrosion, and deposits within the cooling system.</p>
+      <p>When coolant levels become too low, heat cannot move away from the engine as effectively. This can cause temperatures to rise beyond safe operating limits. Continued operation under these conditions may damage important engine parts.</p>
+      <p>Regular coolant checks and cooling system inspections help maintain proper temperature control. Drivers should never assume that a truck is safe to operate simply because its temperature gauge looks normal.</p>
+    </section>
+
+    <!-- ===== Section 2 ===== -->
+    <section class="card reveal">
+      <h2>2. How Small Coolant Leaks Become Major Problems</h2>
+      <p>A small leak may seem harmless at first. However, even a minor loss can reduce the amount of coolant available to protect the engine. The problem becomes more serious when the truck regularly carries heavy loads or operates for extended periods.</p>
+      <p>Coolant can escape through cracked hoses, loose connections, damaged radiator fittings, worn water pump seals, or failing gaskets. Some leaks only appear when the engine reaches operating temperature. This makes them harder to identify during a basic visual inspection.</p>
+      <p>Drivers may notice a sweet smell, dried coolant deposits, or repeated drops in the coolant reservoir. These signs should not be ignored. Adding more coolant without finding the source only provides temporary relief.</p>
+      <p>A professional pressure test can help locate leaks that are difficult to see. Early diagnosis also reduces the chance of additional damage to the engine and cooling system.</p>
+    </section>
+
+    <!-- ===== Section 3 ===== -->
+    <section class="card reveal">
+      <h2>3. How Coolant Loss Causes Engine Overheating</h2>
+      <p>One of the most serious effects of an undetected coolant leak is engine overheating. When the cooling system loses too much fluid, it may not remove heat effectively. As a result, engine temperatures can rise during normal operation.</p>
+      <p>High temperatures place additional stress on metal components. The cylinder head may expand unevenly, while other internal parts experience excessive thermal pressure. These conditions can affect engine performance and increase the risk of mechanical failure.</p>
+      <p>Repeated overheating can also weaken gaskets and damage seals. In severe cases, the engine may suffer permanent internal damage that requires extensive repairs.</p>
+      <p>Drivers should pay attention to rising temperature readings and warning lights. Continuing to operate an overheating truck can turn a manageable cooling system problem into a major engine repair.</p>
+    </section>
+
+    <!-- ===== Section 4 ===== -->
+    <section class="card reveal">
+      <h2>4. The Risk of Cylinder Head and Head Gasket Damage</h2>
+      <p>The cylinder head and head gasket are important parts of a diesel engine. The head gasket seals the connection between the cylinder head and engine block. It helps maintain compression while keeping coolant and engine oil in their proper passages.</p>
+      <p>When an engine overheats because of coolant loss, the cylinder head may become distorted. Excessive heat can also weaken the head gasket and damage its sealing ability.</p>
+      <p>A damaged head gasket may allow coolant to enter the combustion chamber or mix with engine oil. Drivers may notice white exhaust smoke, unexplained coolant loss, rough operation, or contaminated oil.</p>
+      <p>These symptoms require immediate attention. A technician may perform a cooling system pressure test, combustion gas test, or other diagnostic checks to confirm the problem. Ignoring gasket damage can lead to much more serious internal engine failure.</p>
+    </section>
+
+    <!-- ===== Section 5 ===== -->
+    <section class="card reveal">
+      <h2>5. How Coolant Mixing With Engine Oil Damages Internal Parts</h2>
+      <p>Engine oil protects moving components by creating a lubricating film between metal surfaces. When coolant enters the lubrication system, it can reduce the oil's ability to protect those parts.</p>
+      <p>Coolant contamination may cause the oil to become cloudy or develop a milky appearance. It can also damage the oil's protective properties and contribute to sludge formation. This increases friction between internal components.</p>
+      <p>Engine bearings, crankshaft surfaces, and other moving parts may experience accelerated wear. Continued operation with contaminated oil can result in severe damage.</p>
+      <p>Drivers should never treat unusual oil appearance as a minor issue. A technician should identify the source of contamination and inspect the affected components before the engine returns to regular service.</p>
+    </section>
+
+    <!-- ===== Section 6 ===== -->
+    <section class="card reveal">
+      <h2>6. Why Coolant Leaks Can Cause Corrosion Inside the Engine</h2>
+      <p>Coolant contains protective additives that help prevent corrosion inside the cooling system. However, coolant loses its effectiveness over time. Incorrect coolant mixtures and neglected maintenance can also reduce protection.</p>
+      <p>When a leak allows coolant levels to drop, air may enter parts of the cooling system. This can encourage corrosion in areas that need consistent coolant circulation. Rust and deposits may begin forming inside passages, radiators, and other components.</p>
+      <p>These deposits can restrict coolant flow and reduce heat transfer. As a result, certain engine areas may become hotter than others.</p>
+      <p>Using the correct coolant type and following service intervals helps reduce these risks. A technician can also inspect the system for contamination, corrosion, and restricted circulation during routine maintenance.</p>
+    </section>
+
+    <!-- ===== Section 7 ===== -->
+    <section class="card reveal">
+      <h2>7. How Internal Coolant Leaks Affect Diesel Engine Combustion</h2>
+      <p>Not all coolant leaks are visible from outside the engine. Some develop internally through a damaged head gasket, cracked cylinder head, or faulty engine component.</p>
+      <p>When coolant enters a combustion chamber, it can interfere with normal combustion. Drivers may notice white exhaust smoke, rough engine operation, power loss, or difficult starting.</p>
+      <p>In severe situations, a large amount of coolant entering a cylinder can create a condition known as hydrolock. Because liquid cannot compress like air, the piston may be unable to complete its normal movement. This can cause serious mechanical damage.</p>
+      <p>Unusual exhaust smoke combined with unexplained coolant loss deserves prompt inspection. Accurate Diesel Engine Repair helps identify the source instead of treating symptoms without correcting the underlying problem.</p>
+    </section>
+
+    <!-- ===== Section 8 ===== -->
+    <section class="card reveal">
+      <h2>8. Warning Signs Drivers Should Never Ignore</h2>
+      <p>Early warning signs can help drivers prevent severe engine damage. A consistently dropping coolant level is one of the clearest indications that something may be wrong. Drivers should also look for coolant stains near hoses, radiator connections, and the water pump.</p>
+      <p>Other warning signs include a sweet odor, visible steam, rising engine temperatures, and frequent overheating alerts. White exhaust smoke may indicate that coolant is entering the combustion chamber, although other conditions can also produce white smoke.</p>
+      <p>Changes in engine oil deserve attention as well. A milky appearance or unusual oil level may indicate contamination that requires further testing.</p>
+      <p>Drivers should stop safely when an engine overheats. They should never remove a radiator cap while the cooling system is hot or pressurized. A qualified technician should inspect the truck before continued operation.</p>
+    </section>
+
+    <!-- ===== Section 9 ===== -->
+    <section class="card reveal">
+      <h2>9. How Professional Maintenance Helps Prevent Internal Engine Damage</h2>
+      <p>Preventive maintenance helps detect cooling system problems before they become expensive failures. Professional technicians can inspect hoses, radiator connections, thermostats, water pumps, coolant condition, and pressure levels.</p>
+      <p>At M&amp;J truck &amp; trailer Repair, identifying the cause of a coolant leak is an important part of addressing diesel engine problems. Proper testing helps determine whether the issue involves an external leak or internal engine damage.</p>
+      <p>Other maintenance services also support commercial vehicle reliability. Truck &amp; Trailer Repair helps address mechanical concerns affecting trucks and trailers. Roadside Truck Repair can help drivers facing unexpected breakdowns away from the shop. Truck Brake Repair supports safe stopping performance, while Truck Electrical Repair addresses issues involving wiring, charging systems, and vehicle electronics.</p>
+      <p>Diesel exhaust concerns may also require attention. DPF Cleaning can help address soot buildup when inspection confirms that the diesel particulate filter needs service. However, filter maintenance does not replace the need to diagnose coolant leaks or engine cooling problems.</p>
+      <p>Regular inspections, correct coolant selection, and timely repairs can help reduce breakdown risks and extend engine service life.</p>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq-block reveal">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="section-sub"></div>
+
+      <details class="faq">
+        <summary>1. Can a Small Coolant Leak Damage a Diesel Engine?</summary>
+        <div class="faq-answer">
+          <p>Yes. A small leak can gradually lower coolant levels and reduce the cooling system's ability to control engine temperature. Continued coolant loss may eventually cause overheating and internal engine damage.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>2. How Do I Know If Coolant Is Leaking Inside My Diesel Engine?</summary>
+        <div class="faq-answer">
+          <p>Common signs include unexplained coolant loss, white exhaust smoke, rough engine operation, and milky-looking engine oil. A professional pressure test and other diagnostic checks can help confirm an internal leak.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>3. Can a Diesel Engine Run With Low Coolant?</summary>
+        <div class="faq-answer">
+          <p>Operating with low coolant is risky because the engine may not receive enough cooling. This can cause overheating, gasket damage, and other serious mechanical problems. Drivers should address low coolant levels before continuing normal operation.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>4. Why Does My Truck Keep Losing Coolant Without Visible Leaks?</summary>
+        <div class="faq-answer">
+          <p>Coolant may escape through small leaks that appear only under pressure or when the engine is hot. It may also enter the combustion chamber or lubrication system through damaged internal components. Professional testing can help locate the source.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>5. Can Overheating From Coolant Loss Require an Engine Rebuild?</summary>
+        <div class="faq-answer">
+          <p>Severe overheating can damage the cylinder head, pistons, bearings, and other internal components. Depending on the damage, repairs may involve machining, component replacement, or a complete engine rebuild. Proper diagnosis determines the necessary work.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ===== Conclusion ===== -->
+    <section class="conclusion reveal">
+      <h2>Conclusion</h2>
+      <p>Undetected coolant leaks can cause serious damage to diesel engines when drivers ignore early warning signs. Continued coolant loss can lead to overheating, cylinder head damage, gasket failure, oil contamination, and internal corrosion. These problems can become expensive when they remain untreated.</p>
+      <p>Regular cooling system inspections and timely repairs help protect important engine components. Drivers should also respond quickly to unusual temperature readings, disappearing coolant, and changes in exhaust smoke or engine oil.</p>
+      <p>For dependable Diesel Engine Repair in Sacramento CA, <a href="http://mjtruckrepairsca.com/" target="_blank" rel="noopener">M&amp;J truck &amp; trailer Repair</a> can help commercial vehicle owners identify cooling system problems and address engine concerns. Taking care of small leaks early can help reduce costly repairs, avoid unexpected downtime, and keep diesel trucks operating reliably.</p>
+    </section>
+
+  </article>
+
+  <!-- ===== Internal Linking: Previous Article ===== -->
+  <section class="interlink-section reveal">
+    <div class="interlink-head">
+      <span>Related Reading</span>
+      <h2>You May Also Like</h2>
+      <div class="section-sub"></div>
+    </div>
+
+    <a class="interlink-card" href="https://adenpearce896.github.io/Truck-Trailer-Repair/" target="_blank" rel="noopener">
+      <div class="interlink-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M5 11h14v2H5v-2zm0 4h9v2H5v-2zm0-8h14v2H5V7zm12.5 10.5L15 15l2.5-2.5V10L13 14.5 17.5 19v-1.5z"/></svg>
+      </div>
+      <div class="interlink-body">
+        <span class="interlink-tag">Trailer Repair Guide</span>
+        <h3>How Can Improper Trailer Weight Distribution Lead to Repeated Suspension and Axle Failures?</h3>
+        <p>Uneven trailer loading can silently damage springs, axles, tires, and frame components. Read our detailed guide on the warning signs and how proper weight distribution prevents repeated mechanical failures.</p>
+        <span class="interlink-cta">
+          Read the Article
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7v-4H4v-6h9V5z"/></svg>
+        </span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ===== Find Us On Google Maps ===== -->
+  <section class="map-section reveal">
+    <h2>Find Us On <span>Google Maps</span></h2>
+    <div class="section-sub"></div>
+
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2468.6557685984676!2d-121.4099206!3d38.477505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac5c0de67c6af%3A0xa6740be6f96a9f1!2sM%26J%20truck%20%26%20trailer%20Repair!5e1!3m2!1sen!2s!4v1797539997028!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-item">
+        <h3>Address</h3>
+        <p>8000 Skywoods Way, Sacramento, CA 95828, United States</p>
+      </div>
+      <div class="contact-item">
+        <h3>Phone</h3>
+        <p><a href="tel:+12795995541">(279) 599-5541</a></p>
+      </div>
+      <div class="contact-item">
+        <h3>Email</h3>
+        <p><a href="mailto:jashansinghwaraich001@gmail.com">jashansinghwaraich001@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <h3>Website</h3>
+        <p><a href="http://mjtruckrepairsca.com/" target="_blank" rel="noopener">mjtruckrepairsca.com</a></p>
+      </div>
+    </div>
+
+    <div class="map-actions">
+      <a class="btn" href="https://maps.app.goo.gl/TwFEfTBAgVk2kup4A" target="_blank" rel="noopener">Get Directions</a>
+      <a class="btn btn-outline" href="tel:+12795995541">Call Now</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb66aCO8f6uIHgLltVd2LttT_IzPc696extlpO1ZKK0Ww6Y3885HUKeVuQdcLPbBV_jUDmE2iYUCkNkk7YZ3sCcsF1COO_clJEmPQo320Kr3aKqpQ-XiCh8Tvmm-c5-u381p0tsB9roHqm_r=w203-h176-k-no" alt="M&amp;J truck &amp; trailer Repair">
+    <h3>M&amp;J truck &amp; trailer Repair</h3>
+    <p>8000 Skywoods Way, Sacramento, CA 95828, United States</p>
+    <div class="footer-links">
+      <a href="tel:+12795995541">(279) 599-5541</a>
+      <a href="mailto:jashansinghwaraich001@gmail.com">jashansinghwaraich001@gmail.com</a>
+      <a href="http://mjtruckrepairsca.com/" target="_blank" rel="noopener">mjtruckrepairsca.com</a>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> M&amp;J truck &amp; trailer Repair. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Floating call button (mobile) -->
+<a class="float-call" href="tel:+12795995541" aria-label="Call M&amp;J truck &amp; trailer Repair">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+</a>
+
+<script>
+  /* ---------- Reading progress bar ---------- */
+  var progress = document.getElementById('progress');
+  var header = document.getElementById('siteHeader');
+
+  function onScroll(){
+    var doc = document.documentElement;
+    var scrollTop = doc.scrollTop || document.body.scrollTop;
+    var height = doc.scrollHeight - doc.clientHeight;
+    var percent = height > 0 ? (scrollTop / height) * 100 : 0;
+    progress.style.width = percent + '%';
+
+    if(scrollTop > 40){
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.1, rootMargin: '0px 0px -60px 0px'});
+    revealEls.forEach(function(el){ observer.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- FAQ: close others when one opens ---------- */
+  var faqs = document.querySelectorAll('details.faq');
+  faqs.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqs.forEach(function(other){
+          if(other !== item){ other.open = false; }
+        });
+      }
+    });
+  });
+
+  /* ---------- Year ---------- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
